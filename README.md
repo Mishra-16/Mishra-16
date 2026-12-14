@@ -8,7 +8,7 @@ Computer Science & Engineering graduate (2026), interested in building reliable 
 
 **[Charcha](https://charcha-social-network.onrender.com/)**
 
-Full-stack social networking platform focused on application performance, reliability, and user experience.
+Full-stack social networking platform featuring database query optimization from 81 to 4 and 107 passing automated tests.
 
 **[World of Infinity](https://github.com/Mishra-16/world-of-infinity)**
 
