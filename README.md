@@ -20,9 +20,13 @@ RAG-based document assistant for context-aware question answering.
 
 ## Technical Focus
 
-Python · Django · React.js · PostgreSQL · REST APIs
+**Development:** Python · JavaScript · Django · React.js · REST APIs
 
-RAG · LLMs · LangChain
+**Database:** PostgreSQL · SQL
+
+**AI Integration:** RAG · LLMs · LangChain
+
+**Engineering:** Git · Automated Testing · Database Optimization
 
 ## Connect
 
